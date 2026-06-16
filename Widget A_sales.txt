@@ -1,0 +1,4 @@
+Date: 2026-01-15, Quantity: 10, Price: 19.99, Total Sales: $199.90
+Date: 2026-01-16, Quantity: 8, Price: 19.99, Total Sales: $159.92
+Date: 2026-01-17, Quantity: 6, Price: 19.99, Total Sales: $119.94
+Date: 2026-01-18, Quantity: 15, Price: 19.99, Total Sales: $299.85
